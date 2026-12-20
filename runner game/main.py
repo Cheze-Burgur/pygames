@@ -7,7 +7,8 @@ pygame.display.set_caption('Game')
 
 clock = pygame.time.Clock()
 
-test_surface = pygame.image.load('runner game\\graphics\\Sky.png')
+sky_surface = pygame.image.load('runner game/graphics/Sky.png')
+ground_surface = pygame.image.load('runner game/graphics/ground.png')
 
 while True:
     # check for inputs (event loop)
@@ -17,7 +18,8 @@ while True:
             exit()
 
     # screen.blit(test_surface, (0,0))
-    screen.blit(test_surface, (0, 0))
+    screen.blit(sky_surface, (0, 0))
+    screen.blit(ground_surface, (0, 300))
 
     # draw elements
     # update everything
