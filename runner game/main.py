@@ -7,8 +7,7 @@ pygame.display.set_caption('Game')
 
 clock = pygame.time.Clock()
 
-test_surface = pygame.Surface((100,200))
-test_surface.fill('#ff0000')
+test_surface = pygame.image.load('graphics/Sky.png')
 
 while True:
     # check for inputs (event loop)
