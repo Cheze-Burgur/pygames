@@ -29,9 +29,8 @@ while True:
     screen.blit(ground_surf, (0, 300))
     screen.blit(text_surf, (300, 50))
 
-    snail_rect.left -= 4
-    if snail_rect.left < -72:
-        snail_rect.left = 800
+    snail_rect.x -= 4
+    if snail_rect.right <= 0: snail_rect.left = 800
     screen.blit(snail_surf, snail_rect)
 
     screen.blit(player_surf, player_rect)
