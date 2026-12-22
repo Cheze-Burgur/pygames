@@ -38,7 +38,8 @@ while True:
     screen.blit(snail_surf, snail_rect)
     screen.blit(player_surf, player_rect)
 
-    pygame.draw.line(screen, 'black', (0,0), (800, 400), 5)
+    pygame.draw.line(screen, 'black', pygame.mouse.get_pos(), snail_rect.center, 10)
+    pygame.draw.ellipse(screen, 'Blue', pygame.Rect(50, 200, 100, 100))
 
     # update everything
     pygame.display.update()
